@@ -2,8 +2,7 @@ const express = require('express')
 const app = express()
 
 app.get('/', (req, res) => {
-  res.send('<h1>Pipe open</h1>')
-})
+  res.send('<h1>Pipe open v1.1 - Auto-deployed!</h1>')
 
 app.get('/sekret', (req, res) => {
   res.send({ what: 'cookie'})
